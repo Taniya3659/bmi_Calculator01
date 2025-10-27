@@ -1,0 +1,27 @@
+
+body{
+    text-align: center;
+    margin-top: 80px;
+    font-family: Arial;
+}
+
+
+input{
+    padding: 5px;
+}
+
+
+button{
+    padding: 5px 10px;
+    background-color: red;
+    color: black;
+    border: none;
+    border-radius: 5px;
+}
+
+
+button:hover{
+    background-color: green;
+    color: orange;
+    
+}
